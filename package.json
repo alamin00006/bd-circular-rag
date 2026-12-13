@@ -8,13 +8,13 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "node init && tsx watch src/server.ts",
+    "dev": "tsx watch src/server.ts",
     "worker": "tsx watch src/worker.ts",
     "migrate": "tsx src/db/migrate.ts",
     "setup": "tsx src/scripts/setup.ts",
-    "build": "node init && tsc -p tsconfig.build.json",
-    "start": "node init && node dist/server.js",
-    "start:worker": "node init && node dist/worker.js",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "start:worker": "node dist/worker.js",
     "migrate:prod": "node dist/db/migrate.js",
     "typecheck": "tsc --noEmit"
   },
